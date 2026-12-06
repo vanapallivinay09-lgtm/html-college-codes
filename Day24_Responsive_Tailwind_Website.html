@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tailwind Intro - Vinay</title>
+  <!-- STEP 1: Add Tailwind CDN - Just 1 line! No style.css needed! -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans p-5">
+
+<h1 class="text-3xl font-bold text-center mb-5">Tailwind CSS - Day 23</h1>
+
+<!-- 1. Normal CSS vs Tailwind -->
+<div class="bg-white p-4 rounded-lg border-2 border-black mb-5">
+  <h3 class="font-bold text-lg">1. Normal CSS vs Tailwind</h3>
+  <p class="mt-2"><b>Normal CSS:</b></p>
+  <code class="bg-gray-100 p-2 block">.card { background: white; padding: 15px; border-radius: 8px; }</code>
+  <p class="mt-2"><b>Tailwind:</b> You write classes DIRECTLY in HTML!</p>
+  <code class="bg-gray-100 p-2 block">class="bg-white p-4 rounded-lg border-2"</code>
+  <p class="mt-2">No separate .card needed!</p>
+</div>
+
+<!-- 2. Colors, Padding, Margin -->
+<div class="bg-white p-4 rounded-lg border-2 border-black mb-5">
+  <h3 class="font-bold text-lg">2. Colors + Spacing</h3>
+  <div class="bg-red-500 text-white p-4 m-2 rounded">bg-red-500 p-4 m-2</div>
+  <div class="bg-blue-500 text-white p-6 m-2 rounded-lg">bg-blue-500 p-6 rounded-lg</div>
+  <div class="bg-green-500 text-white px-8 py-2 m-2 rounded-full">px-8 py-2 rounded-full (pill button!)</div>
+  <p class="text-sm text-gray-500 mt-2">p-4 = padding 16px, m-2 = margin 8px, px = left+right, py = top+bottom</p>
+</div>
+
+<!-- 3. Flexbox in Tailwind - 1 line! -->
+<div class="bg-white p-4 rounded-lg border-2 border-black mb-5">
+  <h3 class="font-bold text-lg">3. Flexbox in Tailwind - Remember Day 18-19?</h3>
+  <div class="flex justify-between items-center bg-blue-100 p-3 rounded">
+    <div class="bg-white border p-3">Logo</div>
+    <div class="bg-white border p-3 flex-1 mx-2 text-center">Search - flex-1 grows!</div>
+    <div class="bg-white border p-3">Login</div>
+  </div>
+  <code class="bg-gray-100 p-2 block mt-2">class="flex justify-between items-center"</code>
+  <p class="text-sm text-gray-500">flex = display:flex, justify-between = justify-content: space-between</p>
+</div>
+
+<!-- 4. Grid in Tailwind - 1 line! -->
+<div class="bg-white p-4 rounded-lg border-2 border-black mb-5">
+  <h3 class="font-bold text-lg">4. Grid in Tailwind - Remember Day 21?</h3>
+  <div class="grid grid-cols-3 gap-3">
+    <div class="bg-red-200 p-4 text-center rounded">1</div>
+    <div class="bg-green-200 p-4 text-center rounded">2</div>
+    <div class="bg-blue-200 p-4 text-center rounded">3</div>
+    <div class="bg-yellow-200 p-4 text-center rounded">4</div>
+    <div class="bg-purple-200 p-4 text-center rounded">5</div>
+    <div class="bg-pink-200 p-4 text-center rounded">6</div>
+  </div>
+  <code class="bg-gray-100 p-2 block mt-2">class="grid grid-cols-3 gap-3"</code>
+</div>
+
+<!-- 5. Responsive - md: lg: - Like Media Queries Day 18! -->
+<div class="bg-white p-4 rounded-lg border-2 border-black mb-5">
+  <h3 class="font-bold text-lg">5. Responsive - Easiest Media Query!</h3>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+    <div class="bg-blue-200 p-4 text-center rounded">Card 1 - Mobile: 1 col, Tablet: 2, Laptop: 3</div>
+    <div class="bg-blue-200 p-4 text-center rounded">Card 2</div>
+    <div class="bg-blue-200 p-4 text-center rounded">Card 3</div>
+  </div>
+  <code class="bg-gray-100 p-2 block mt-2">grid-cols-1 md:grid-cols-2 lg:grid-cols-3</code>
+  <p class="text-sm text-gray-500">md: = tablet (768px), lg: = laptop (1024px) - No @media needed!</p>
+</div>
+
+<!-- 6. Real Example - Your Website in Tailwind -->
+<div class="bg-white p-4 rounded-lg border-2 border-black mb-5">
+  <h3 class="font-bold text-lg">6. Your Website - Tailwind Version</h3>
+  <div class="flex justify-between items-center bg-black text-white p-4 rounded">
+    <h2 class="font-bold text-xl">Vinay's Website</h2>
+    <div class="flex gap-4">
+      <a href="#" class="hover:text-blue-300">Home</a>
+      <a href="#" class="hover:text-blue-300">About</a>
+      <a href="#" class="hover:text-blue-300">Projects</a>
+    </div>
+  </div>
+  <div class="text-center bg-white p-6 mt-3 rounded border">
+    <h1 class="text-2xl font-bold">Hi, I'm Vinay 👋</h1>
+    <p class="text-gray-600 mt-2">Learning HTML, CSS, Python + Tailwind</p>
+    <img src="https://via.placeholder.com/150" class="w-32 h-32 rounded-full mx-auto mt-3 border-4 border-blue-500 object-cover" alt="Photo">
+    <br>
+    <button class="bg-blue-500 hover:bg-blue-700 text-white px-6 py-2 rounded-full mt-3">See My Projects</button>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3">
+    <div class="bg-gray-100 p-4 text-center rounded"><h3 class="font-bold">HTML</h3><p class="text-sm">Day 1-20</p></div>
+    <div class="bg-gray-100 p-4 text-center rounded"><h3 class="font-bold">CSS</h3><p class="text-sm">Day 1-22</p></div>
+    <div class="bg-gray-100 p-4 text-center rounded"><h3 class="font-bold">Python</h3><p class="text-sm">Day 1-23</p></div>
+  </div>
+</div>
+
+<div class="bg-white p-4 rounded-lg border-2 border-black">
+  <h3 class="font-bold text-lg">Cheat Sheet - Save This!</h3>
+  <table class="w-full text-left mt-2" border="1" cellpadding="8">
+    <tr><th>CSS</th><th>Tailwind</th></tr>
+    <tr><td>background: white</td><td>bg-white</td></tr>
+    <tr><td>padding: 16px</td><td>p-4</td></tr>
+    <tr><td>margin: 8px</td><td>m-2</td></tr>
+    <tr><td>display: flex</td><td>flex</td></tr>
+    <tr><td>justify-content: between</td><td>justify-between</td></tr>
+    <tr><td>display: grid</td><td>grid</td></tr>
+    <tr><td>grid-template-columns: 3</td><td>grid-cols-3</td></tr>
+    <tr><td>border-radius: 8px</td><td>rounded-lg</td></tr>
+    <tr><td>border-radius: 999px</td><td>rounded-full</td></tr>
+    <tr><td>font-size: 24px, bold</td><td>text-2xl font-bold</td></tr>
+    <tr><td>text-align: center</td><td>text-center</td></tr>
+    <tr><td>@media (min-width: 768px)</td><td>md:</td></tr>
+    <tr><td>:hover background</td><td>hover:bg-blue-700</td></tr>
+  </table>
+  <p class="mt-3"><b>Rule:</b> Numbers: 1=4px, 2=8px, 3=12px, 4=16px, 5=20px, 6=24px, 8=32px</p>
+</div>
+
+</body>
+</html>
